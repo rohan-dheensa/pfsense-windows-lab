@@ -32,4 +32,4 @@ Firewall rules are evaluated top-to-bottom on the LAN interface:
 * <img width="1006" height="729" alt="image" src="https://github.com/user-attachments/assets/cb001c2e-3e85-455c-82b7-c083a6e7e1c4" />
 ` — pfSense LAN firewall rules showing Pass on VM 1 (`192.168.1.12`) .
 * <img width="773" height="517" alt="image" src="https://github.com/user-attachments/assets/0b6a9f25-2bdb-4f29-bc22-dea2a81f5122" />
-` — pfSense LAN firewall rules showing  reject on VM 2 (`192.168.1.12`).
+` — pfSense LAN firewall rules showing  reject on VM 2 (`192.168.1.11`).
