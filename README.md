@@ -29,7 +29,7 @@ Firewall rules are evaluated top-to-bottom on the LAN interface:
 * **Port-range nuance:** Setting destination ports to `80 - 443` covers HTTP (`80`) and HTTPS (`443`) as well as any ports in between; in production, an alias containing only ports `80` and `443` enforces tighter least-privilege control.
 
 ## Screenshots
-* `<img width="1006" height="729" alt="image" src="https://github.com/user-attachments/assets/cb001c2e-3e85-455c-82b7-c083a6e7e1c4" />
+* <img width="1006" height="729" alt="image" src="https://github.com/user-attachments/assets/cb001c2e-3e85-455c-82b7-c083a6e7e1c4" />
 ` — pfSense LAN firewall rules showing Pass (`192.168.1.12`) and Reject (`192.168.1.11`).
-* `<img width="773" height="517" alt="image" src="https://github.com/user-attachments/assets/0b6a9f25-2bdb-4f29-bc22-dea2a81f5122" />
+* <img width="773" height="517" alt="image" src="https://github.com/user-attachments/assets/0b6a9f25-2bdb-4f29-bc22-dea2a81f5122" />
 ` — Side-by-side browser test showing `google.com` loading on VM 2 and failing on VM 1.
